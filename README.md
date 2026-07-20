@@ -1,16 +1,71 @@
-# mini_katalog
+# Bloom Beauty
 
-A new Flutter project.
+## Proje Adı
 
-## Getting Started
+Bloom Beauty
 
-This project is a starting point for a Flutter application.
+## Kısa Açıklama
 
-A few resources to get you started if this is your first Flutter project:
+Bloom Beauty, Flutter kullanılarak geliştirilmiş bir kozmetik alışveriş uygulamasıdır. Kullanıcılar ürünleri görüntüleyebilir, ürün detaylarını inceleyebilir ve ürünleri sepete ekleyebilir. Uygulama, Flutter'ın temel widget yapıları ve sayfa geçişleri kullanılarak geliştirilmiştir.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Kullanılan Flutter Sürümü
+
+- Flutter SDK: 3.35.3
+- Dart SDK: (flutter --version çıktısındaki Dart sürümünü yazın.)
+
+---
+
+## Kullanılan Teknolojiler
+
+- Flutter
+- Dart
+- Visual Studio Code
+- Android Studio
+
+---
+
+## Çalıştırma Adımları
+
+### 1. Repoyu klonlayın
+
+```bash
+git clone https://github.com/Hacerertan/bloom-beauty-flutter.git
+```
+
+### 2. Proje klasörüne girin
+
+```bash
+cd bloom-beauty-flutter
+```
+
+### 3. Gerekli paketleri yükleyin
+
+```bash
+flutter pub get
+```
+
+### 4. Uygulamayı çalıştırın
+
+```bash
+flutter run
+```
+
+---
+
+## Özellikler
+
+- Ürün listeleme
+- GridView tasarımı
+- Ürün detay sayfası
+- Sepete ürün ekleme
+- Sepet ekranı
+- Asset kullanımı
+- Navigator ile sayfa geçişleri
+
+---
+
+## Proje Görselleri
+
+Uygulamaya ait ekran görüntüleri aşağıda yer almaktadır.
